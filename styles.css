@@ -1,3 +1,10 @@
+/**
+ * @file This CSS file provides a dark theme for the TV Buying Guide application.
+ * It sets a dark background for the body, navbar, and content containers, with white text for contrast.
+ * The styles also include adjustments for form elements, links, and headers to ensure a consistent
+ * and visually appealing dark mode experience.
+ */
+
 body {
     background-color: #121212; /* Koyu arka plan rengi */
     color: #fff; /* Beyaz metin rengi */

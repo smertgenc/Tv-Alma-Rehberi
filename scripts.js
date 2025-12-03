@@ -1,4 +1,20 @@
+/**
+ * @file This script handles the filtering and display of television products for the TV Buying Guide.
+ * It initializes a list of products and sets up event listeners to filter them based on user-selected criteria
+ * such as brand, type, and resolution. The filtered results are then dynamically rendered on the page.
+ */
+
 document.addEventListener("DOMContentLoaded", function() {
+    /**
+     * @type {Array<Object>}
+     * An array of television product objects. Each object contains details about a specific TV.
+     * @property {number} id - The unique identifier for the product.
+     * @property {string} brand - The brand name of the TV (e.g., "SAMSUNG", "LG").
+     * @property {string} type - The screen technology of the TV (e.g., "LED TV", "OLED TV").
+     * @property {string} resolution - The display resolution of the TV (e.g., "4K UHD", "Full HD").
+     * @property {string} image - The file path for the product image.
+     * @property {number} price - The price of the TV in TL.
+     */
     var products = [
         {
             id: 1,
@@ -132,7 +148,11 @@ document.addEventListener("DOMContentLoaded", function() {
         // Diğer ürünler...
     ];
 
-    // Filtreleme işlevi
+    /**
+     * Filters the products based on the selected checkboxes for brand, type, and resolution.
+     * It reads the checked values from the form inputs and filters the global `products` array.
+     * After filtering, it calls `displayProducts` to update the UI with the results.
+     */
     function filterProducts() {
         var filteredProducts = products.filter(function(product) {
             var brandFilters = Array.from(document.querySelectorAll("#brand-form input:checked")).map(function(checkbox) {
@@ -155,7 +175,12 @@ document.addEventListener("DOMContentLoaded", function() {
         displayProducts(filteredProducts);
     }
 
-    // Sonuçları gösterme işlevi
+    /**
+     * Renders a list of products to the page.
+     * It clears the current results and displays the provided products in a grid format.
+     * If the list is empty, it displays a "no results" message.
+     * @param {Array<Object>} products - An array of product objects to display.
+     */
     function displayProducts(products) {
         var resultsSection = document.getElementById("results");
         resultsSection.innerHTML = "";
@@ -182,7 +207,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     }
 
-    // Form submit olaylarını dinleme
+    // Add event listeners to all filter forms to re-filter when submitted.
     document.getElementById("budget-form").addEventListener("submit", function(event) {
         event.preventDefault();
         filterProducts();
@@ -203,6 +228,6 @@ document.addEventListener("DOMContentLoaded", function() {
         filterProducts();
     });
 
-    // Sayfa yüklendiğinde ürünleri göster
+    // Initially display all products when the page loads.
     displayProducts(products);
 });
