@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffettin Mert Genç | Data Science & AI Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="light">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">SMG<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle" class="theme-btn">
+                    <i data-lucide="moon" class="moon-icon"></i>
+                    <i data-lucide="sun" class="sun-icon hidden"></i>
+                </button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <div class="mobile-menu hidden">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text fade-in">
+                <span class="badge">Data Scientist & AI Developer</span>
+                <h1>Saffettin Mert <span>Genç</span></h1>
+                <p>Management Information Systems Student passionate about solving real-world problems with scalable data products.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-delay">
+                <div class="image-wrapper">
+                    <div class="image-placeholder">
+                        <span style="font-size: 3rem;">🧑‍💻</span>
+                        <p>Profile Photo Placeholder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section bg-alt">
+        <div class="container text-center">
+            <div class="section-header fade-in-scroll">
+                <h2>About Me</h2>
+                <p class="about-text">
+                    I am a Management Information Systems student with a strong focus on Data Science and Artificial Intelligence.
+                    I have successfully completed bootcamp processes in collaboration with Vodafone & Koç Holding, gaining hands-on experience in Python, SQL, Data Analysis, and Generative AI.
+                </p>
+                <p class="about-text">
+                    My goal is to develop scalable data products that solve real-life problems. I thrive in analytical thinking, problem-solving, and team environments, always eager to learn and implement the latest technologies in AI.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header text-center fade-in-scroll">
+                <h2>Technical Skills</h2>
+                <p>My technical toolkit and areas of expertise</p>
+            </div>
+            <div class="skills-grid">
+                <!-- Skills populated by JS or static -->
+                <div class="skill-card fade-in-scroll">
+                    <div class="skill-header">
+                        <i data-lucide="code" class="skill-icon"></i>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Python (Pandas, NumPy, Scikit-learn, TensorFlow)</span>
+                        <span>R</span>
+                        <span>C++</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in-scroll">
+                    <div class="skill-header">
+                        <i data-lucide="database" class="skill-icon"></i>
+                        <h3>Data</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Data Preprocessing</span>
+                        <span>Data Visualization (Matplotlib, Seaborn)</span>
+                        <span>Tableau</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in-scroll">
+                    <div class="skill-header">
+                        <i data-lucide="brain" class="skill-icon"></i>
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span>ML Fundamentals</span>
+                        <span>Deep Learning</span>
+                        <span>Generative AI</span>
+                        <span>NLP</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in-scroll">
+                    <div class="skill-header">
+                        <i data-lucide="terminal" class="skill-icon"></i>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span>SQL (MySQL, SQL Server)</span>
+                        <span>PostgreSQL</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in-scroll">
+                    <div class="skill-header">
+                        <i data-lucide="settings" class="skill-icon"></i>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Git & GitHub</span>
+                        <span>Docker</span>
+                        <span>AWS</span>
+                        <span>Jupyter Notebook</span>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+                <div class="skill-card fade-in-scroll">
+                    <div class="skill-header">
+                        <i data-lucide="users" class="skill-icon"></i>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span>Analytical Thinking</span>
+                        <span>Problem Solving</span>
+                        <span>Teamwork</span>
+                        <span>Communication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-alt">
+        <div class="container">
+            <div class="section-header text-center fade-in-scroll">
+                <h2>Featured Projects</h2>
+                <p>Recent work highlighting my expertise in AI and Web Development</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card fade-in-scroll">
+                    <div class="project-content">
+                        <div class="project-top">
+                            <span class="project-scope">Vodafone “Bi’ Düşünsene” Competition</span>
+                            <h3>Meslek Keşif & Yapay Zeka Destekli Eğitim Platformu</h3>
+                            <span class="project-year">2025</span>
+                        </div>
+                        <p>A career discovery platform integrating AI, mentorship matching, and gamification to help users find their path.</p>
+                        <div class="project-role"><strong>Role:</strong> Team Leader – Mobile & Web Developer</div>
+                        <div class="project-tags">
+                            <span>Mobile Dev</span>
+                            <span>Web Dev</span>
+                            <span>AI Integration</span>
+                            <span>Gamification</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in-scroll">
+                    <div class="project-content">
+                        <div class="project-top">
+                            <span class="project-scope">Aygaz & Koç Holding GenAI Camp</span>
+                            <h3>Generative AI Tabanlı TV Satın Alma Rehberi</h3>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <p>An AI-based TV recommendation system that suggests products based on user inputs using generative AI.</p>
+                        <div class="project-role"><strong>Role:</strong> Web Developer</div>
+                        <div class="project-tags">
+                            <span>Generative AI</span>
+                            <span>Prompt Engineering</span>
+                            <span>Web Dev</span>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header text-center fade-in-scroll">
+                <h2>Certifications & Education</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in-scroll">
+                    <div class="timeline-content left">
+                        <h3>Generative AI Bootcamp</h3>
+                        <p>Aygaz & Koç Holding</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date right">
+                        <span>2024</span>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in-scroll">
+                    <div class="timeline-content left">
+                        <h3>Data Science Bootcamp</h3>
+                        <p>Vodafone</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date right">
+                        <span>2024</span>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in-scroll">
+                    <div class="timeline-content left">
+                        <h3>Python for Data Science</h3>
+                        <p>Coursera</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date right">
+                        <span>2023</span>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in-scroll">
+                    <div class="timeline-content left">
+                        <h3>SQL Fundamentals</h3>
+                        <p>DataCamp</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date right">
+                        <span>2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-alt">
+        <div class="container">
+            <div class="section-header text-center fade-in-scroll">
+                <h2>Get In Touch</h2>
+                <p>Open for opportunities and collaborations</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info fade-in-scroll">
+                    <div class="contact-item">
+                        <div class="icon-box">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div>
+                            <p class="label">Phone</p>
+                            <a href="tel:+905076757188">+90 507 675 71 88</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <p class="label">Email</p>
+                            <a href="mailto:smertgnc@gmail.com">smertgnc@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/smertgenc" target="_blank"><i data-lucide="github"></i></a>
+                        <a href="https://linkedin.com/in/saffettin-mert-genç-a32b41289" target="_blank"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form fade-in-scroll">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" placeholder="Your message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>© 2025 Saffettin Mert Genç. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
